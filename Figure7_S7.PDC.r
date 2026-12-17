@@ -315,7 +315,7 @@ saveRDS(selected_features_for_B, "Rdata/04.hspc-combine.selected_features_for_B.
 
 
 ## *******************************************************************************************
-## Predict HSC1-PDC (Figure 7E, S7C, S7E)
+## Predict HSC1-PDC (Figure 7D, S7E)
 ## *******************************************************************************************
 load("/home/mayao/LABdata/MY/pdc/Rdata/temp03.pdc.seurat.dim_reduc.clustered.rdata")
 load("Rdata/04.hspc-combine.rf_model.randomforest.rdata")
@@ -377,7 +377,7 @@ save(pdc, file = "/home/mayao/LABdata/MY/pdc/Rdata/02.pdc.allgrp.randomforest-pr
 
 
 ## *******************************************************************************************
-## Predict EMPP6-PDC (Figure 7E)
+## Predict EMPP6-PDC (Figure 7D)
 ## *******************************************************************************************
 load("Rdata/04.pdc_E6.seurat.dim_reduc.clustered.rdata")
 load("/home/mayao/LABdata/MY/hsc1_hsc2/mpp/Rdata/04.hspc-combine.rf_model.randomforest.rdata")
@@ -539,7 +539,7 @@ data_df$Cell <- rownames(data_df)
 head(data_df)
 
 
-## ********** Figure 7D **********
+## ********** Figure S7C **********
 colGroup <- c("HSC1_Fresh" = "black",
               "HSC1_ST_48h" = "grey40", 
               "HSC1_S12_72h" = "grey80", 

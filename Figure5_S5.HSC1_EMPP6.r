@@ -324,7 +324,7 @@ for (id in geneset_name){
 df <- Reduce(rbind, meta_list)
 df$Feature <- factor(df$Feature, levels=unique(df$Feature))
 
-## ********* Figure S5C *********
+## ********* Figure S5D *********
 library(ggradar)
 data_wide <- tidyr::pivot_wider(df, names_from = Feature, values_from = Avg_aggr, values_fill = 0)
 data_wide
@@ -441,6 +441,7 @@ save(combine, file = "Rdata/RCombineHSC1.02.hsc-EMPP6EMPP5LyI.combine-obj.rdata"
 ### ******************************************************************************************
 ### Trajectories
 ### ******************************************************************************************
+## ********* Figure S5E *********
 load("Rdata/temp13.blood_new.before_any_process.notfiltergenes.rdata")
 obj <- blood_new %>% subset(Group %in% c("HSC1", "MPP6", "MPP5", "MPP7", "MPP1", "MPP2", "MPP3","MPP4",
                                          "CMP", "CLP", "GMP", "MEP"))
@@ -676,7 +677,7 @@ dev.off()
 load("Rdata/RCombineHSC1.02.hsc-EMPP6EMPP5LyI.combine-obj.rdata")
 obj <- combine
 
-## ********* Figure 5D, S5E, S5F *********
+## ********* Figure 5D, S5F, S5G *********
 ## DF HSPCs genelist
 load("/home/mayao/genome_file/GeneSets/df_geneset_ls.gs_ls.newTermsAdded.rdata")
 geneset_name <- names(gs_ls)
